@@ -28,4 +28,4 @@ We may update this policy from time to time. Changes will be posted on this page
 
 ## Contact
 
-If you have questions about this policy, contact: optimusor2021@gmail.com
+If you have questions about this policy, contact: acegamer202612@gmail.com
